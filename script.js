@@ -211,21 +211,17 @@ const showDetails = (plant) =>{
     modalContainer.showModal()
 
     modalDetails.innerHTML = `
-    <div id="${plant.id}" class="card bg-base-100 shadow-sm">
-                <figure class="p-3">
+    <div id="${plant.id}" class="p-5 space-y-3 ">
+                <h2 class="card-title font-bold">${plant.name}</h2>
+                
                   <img class="rounded-md max-h-[450px] w-full"
                      src="${plant.image}" />
-                </figure>
-                <div class="card-body">
-                  <h2 class="card-title font-bold">${plant.name}</h2>
-                  <p>${plant.description}</p>
-                  <div class="flex items-center">
-                    <a href="" class="btn rounded-full bg-[#DCFCE7] text-[#15803D] text-lg">${plant.category}</a>
-                    <p class="text-right font-bold text-lg"><i class="fa-solid fa-bangladeshi-taka-sign"></i>${plant.price}</p>
-                  </div>
-                  <div class="card mt-3">
-                    <button class="btn bg-[#15803D] rounded-full text-white border-none">Add to Cart</button>
-                  </div>
+                
+                <div class="">
+                  <p><span class=" text-md font-semibold">Category :</span>  ${plant.category}</p>
+                  <p class="my-3"><span class=" text-md font-semibold">Price :</span> <i class="fa-solid fa-bangladeshi-taka-sign"></i>${plant.price}</p>
+                  <p><span class="font-bold">Description :</span> ${plant.description}</p>
+                  
                 </div>
               </div>
     `
