@@ -1,67 +1,5 @@
 
 
-// newsContainer.addEventListener('click', (e) =>{
-//     if(e.target.innerText === 'Bookmark'){
-//         handleBookmarks(e)
-        
-//     }
-// })
-
-// const handleBookmarks = (e) =>{
-//     const title = e.target.parentNode.children[0].innerText;
-//         const id = e.target.parentNode.id;
-//         bookmark.push({
-//             title: title,
-//             id: id
-//         })
-//         displayBookmarks(bookmark)
-// }
-
-// const displayBookmarks = (bookmark) =>{
-//     bookmarkContainer.innerHTML = '';
-//     bookmark.forEach(book =>{
-//         bookmarkContainer.innerHTML += `
-//         <div class="border my-2 p-1">
-//             <h1>${book.title}</h1>
-             // <button onclick="handleDeleteBookmarks('${book.id}')" class="btn btn-xs">Delete</button>
-//         </div>
-//         `
-//     })
-// }
-
-// const handleDeleteBookmarks = (bookmarkId) =>{
-//   const filteredBookmarks = bookmark.filter(book => book.id !== bookmarkId)
-//   bookmark = filteredBookmarks;
-//   displayBookmarks(bookmark)
-// }
-
-// const handleViewDetails = (e) =>{
-//      const id = e.target.parentNode.id;
-//      fetch(`https://news-api-fs.vercel.app/api/news/${id}`)
-//      .then(res => res.json())
-//      .then(data => {
-//         showNewsDetails(data.article);
-//      })
-    
-// }
-
-// const showNewsDetails = (article)=>{
-//     modalNewsDetails.showModal()
-//     modalContainer.innerHTML = `
-//     <h1>${article.title}</h1>
-//     `
-// }
-
-
-
-
-
-
-
-
-
-
-
 const categoryContainer = document.getElementById('category-container');
 const treeCardContainer = document.getElementById('tree-card-container');
 const cartContainer = document.getElementById('cart-container');
@@ -177,10 +115,10 @@ const displayCart = (cart) =>{
     totalPrice.innerText = '0';
     cart.forEach(ca =>{
         cartContainer.innerHTML += `
-         <div class="bg-[#f0fdf4] p-3 rounded-lg m-3 flex justify-between items-center">
-                <div>
-                <h2 class="text-lg">${ca.name}</h2>
-                <p class="text-gray-400 font-medium text-lg"><i class="fa-solid fa-bangladeshi-taka-sign"></i>${ca.price} <i class="fa-solid fa-xmark text-sm"></i> 1</p>
+         <div class="bg-[#f0fdf4] p-3 rounded-lg m-3 flex justify-between items-center w-full">
+                <div >
+                <h2 class="w-full text-sm">${ca.name}</h2>
+                <p class="text-gray-400 text-sm"><i class="fa-solid fa-bangladeshi-taka-sign"></i>${ca.price} <i class="fa-solid fa-xmark text-sm"></i> 1</p>
                 </div>
                 <span onclick="handleDeleteCart('${ca.id}')" id=""><i class="fa-solid fa-xmark text-gray-400 cursor-pointer"></i></span>
               </div>
