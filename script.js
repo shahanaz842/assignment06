@@ -85,7 +85,7 @@ const LoadCategory = () => {
 
 const displayCategory = (categories) => {
     categories.forEach(cat =>{
-        categoryContainer.innerHTML += `<li id="${cat.id}" class="btn bg-[#f0fdf4] border-[#f0fdf4] w-full md:justify-start rounded-sm hover:border-[#15803D] hover:border-4 hover:text-lg">${cat.category_name}</li>`
+        categoryContainer.innerHTML += `<li id="${cat.id}" class="btn bg-[#f0fdf4] border-[#f0fdf4] w-full md:justify-start rounded-sm hover:border-[#15803D] hover:border-4">${cat.category_name}</li>`
     })
     categoryContainer.addEventListener('click', (e) =>{
         const allLi = document.querySelectorAll('li')
@@ -125,8 +125,8 @@ const displayTreeByCategory = (trees) => {
                   <h2 onclick="handleViewDetails('${tree.id}')" class="card-title font-bold cursor-pointer">${tree.name}</h2>
                   <p>${tree.description}</p>
                   <div class="flex items-center">
-                    <a href="" class="btn rounded-full bg-[#DCFCE7] text-[#15803D] text-lg">${tree.category}</a>
-                    <p class="text-right font-bold text-lg"><i class="fa-solid fa-bangladeshi-taka-sign"></i>${tree.price}</p>
+                    <a href="" class="btn rounded-full bg-[#DCFCE7] text-[#15803D] text-sm">${tree.category}</a>
+                    <p class="text-right font-bold text-sm"><i class="fa-solid fa-bangladeshi-taka-sign"></i>${tree.price}</p>
                   </div>
                   <div class="card mt-3">
                     <button class="btn bg-[#15803D] rounded-full text-white border-none">Add to Cart</button>
